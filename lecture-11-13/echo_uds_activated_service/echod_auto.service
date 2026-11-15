@@ -1,0 +1,17 @@
+[Unit]
+Description=Test Echo Service
+After=syslog.service 
+
+After=echod_auto.socket
+Requires=echod_auto.socket
+
+
+[Service]
+Type=simple
+ExecStart=/opt/isel/echod_auto/echod_auto
+Restart=on-failure
+User=isel
+RestrictAddressFamilies=AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
