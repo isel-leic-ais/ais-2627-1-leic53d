@@ -1,0 +1,18 @@
+Debian x96 and kernel demo  compressed img (x86-img-plus-kernel-demo.zip) can be downloaded on a browser using the link:
+
+https://iplx-my.sharepoint.com/:u:/g/personal/jmartins_cc_isel_ipl_pt/IQBhEvC68H2XTqtRwgq5cU0gAcsiHEjuB1XOxzxS3k11WQc?e=sXOYb6&download=1
+
+Copy the zip archive to this folder and extract it using the cmd:
+unzip x86-img-plus-kernel-demo.zip
+
+and remove it after
+
+Execute the script launch_raspberry_vm
+
+login account is:
+
+user: root
+pass: isel
+
+Note the need to to sequence CTRL-ALT-G to leave the window
+

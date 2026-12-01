@@ -9,7 +9,7 @@ After=a.service
 # to see the difference of "Wants" versus "Requires" in case of 
 # an activation failure at service a
 #Wants=a.service
-#Requires=a.service
+Requires=a.service
 
 [Service]
 ExecStart=sleep 2

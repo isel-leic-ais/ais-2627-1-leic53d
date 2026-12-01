@@ -1,0 +1,15 @@
+FROM node:alpine
+
+# some metadata
+LABEL mantainer="Jorge Martins"
+
+#define work directory eventually creating it
+USER node
+WORKDIR /home/node/app
+
+COPY --chown=node [ "package.json", "./" ]
+
+RUN npm install
+ENV NODE_PORT=4000
+COPY --chown=node [ "nodeapp.js", "." ]
+CMD ["node", "nodeapp.js"]

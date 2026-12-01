@@ -1,0 +1,34 @@
+Raspberry compressed img (arm-raspberry-demo.zip) can be downloaded on a browser using the link:
+
+https://iplx-my.sharepoint.com/:u:/g/personal/jmartins_cc_isel_ipl_pt/IQApgEFByydoQKtGMiqnrjpZAYjhnfKhpg9dOGMKH7VK23w?e=0ncJna&download=1
+
+Copy the zip archive to this folder and extract it using the cmd:
+unzip arm-raspberry-demo.zip
+
+and remove it after
+
+Execute the script launch_raspberry_vm
+
+login account is:
+
+user: pi
+pass: raspberry
+
+Note the need to to sequence CTRL-ALT-G to leave the window
+
+=======================================================================
+The downloaded image is a multi partition one
+If you just want to mount it, first create a folder to mount it:
+mkdir mnt
+
+then execute:
+sudo losetup -Pf ..show 2017-04-10-raspbian-jessie-lite.img
+
+And select the /dev/loop for partition p2 as the src dev to mount the image.
+
+For example, if last cmd show /dev/loop14, then execute the command:
+sudo mount /dev/loop14p2 mnt
+
+
+
+ 

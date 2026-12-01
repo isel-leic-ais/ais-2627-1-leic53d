@@ -2,8 +2,8 @@
 Description=Test Echo Service
 After=syslog.service 
 
-After=echod_auto.socket
-Requires=echod_auto.socket
+#After=echod_auto.socket
+#Requires=echod_auto.socket
 
 
 [Service]

@@ -3,10 +3,10 @@ Description= Test Service A
 
 
 [Service]
-ExecStart=sleep 2
+#ExecStart=sleep 2
 ExecStop=sleep 3
 #Replace previous ExecStart comment it and uncomment next
 #to produce an activation failure scenario
-#ExecStart=false
+ExecStart=false
 Type=oneshot
 RemainAfterExit=true
