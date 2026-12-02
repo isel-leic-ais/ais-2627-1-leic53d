@@ -1,8 +1,8 @@
 FROM ubuntu:latest
 LABEL mantainer="Jorge Martins"
 
-RUN apt update && apt install -y net-tools && \
-    apt install -y dnsutils && apt install -y inetutils-ping
+RUN apt update && apt install -y iproute2 && \
+    apt install -y bind9-dnsutils && apt install -y iputils-ping
 
 
 CMD  [ "/bin/bash" ]
