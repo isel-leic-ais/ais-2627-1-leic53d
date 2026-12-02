@@ -1,3 +1,4 @@
+# a not good Dockerfilr not optimizing layers nor start cmd
 FROM ubuntu:latest
 LABEL mantainer="Jorge Martins"
 

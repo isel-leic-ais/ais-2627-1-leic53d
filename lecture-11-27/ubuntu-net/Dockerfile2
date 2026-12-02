@@ -1,3 +1,4 @@
+# a bterr Dockerfile optimizing layers and start cmd
 FROM ubuntu:latest
 LABEL mantainer="Jorge Martins"
 
