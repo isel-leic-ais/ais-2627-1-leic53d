@@ -1,0 +1,19 @@
+services:
+  mytvs_svc:
+    build: 
+        context: ./nodeapp
+    environment: 
+      - NODE_PORT=4004
+    ports:
+        - 4004 
+    networks:
+      - tvs-net
+      
+    volumes:
+      - mytvs-repo:/data
+networks:
+    tvs-net:
+
+
+volumes:
+    mytvs-repo:
